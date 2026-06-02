@@ -112,19 +112,26 @@ For security, you should restrict your API key:
 
 ### Command-Line Arguments
 
-Windows:
+#### Windows:
 
 ```
 ./ppmap.exe --xplane-path "<PATH>" --bbox "<LAT,LON,SIZE>" --google-api-key "<KEY>" --lod "<LOD>"
 ```
 
-MacOS:
+#### MacOS:
 
 ```
 ./ppmap.bin --xplane-path "<PATH>" --bbox "<LAT,LON,SIZE>" --google-api-key "<KEY>" --lod "<LOD>"
 ```
 
-Linux:
+NOTE: If you receive an SSL certificate error, run the following commands BEFORE running the `ppmap.bin` command:
+
+```
+export SSL_CERT_FILE=/etc/ssl/cert.pem
+export REQUESTS_CA_BUNDLE=/etc/ssl/cert.pem
+```
+
+#### Linux:
 
 ```
 ./ppmap --xplane-path "<PATH>" --bbox "<LAT,LON,SIZE>" --google-api-key "<KEY>" --lod "<LOD>"
