@@ -161,9 +161,9 @@ The `--lod` parameter controls the quality and file size of generated neighborho
 
 ## 🌍 Finding Coordinates
 
-To generate a bbox, you can use the map selector at [https://planepals.app/map-selector](https://planepals.app/map-selector):
+To generate a bbox, you can use the map selector at [https://planepals.app/map-select](https://planepals.app/map-select):
 
-1. Open the [Map Selector](https://planepals.app/map-selector)
+1. Open the [Map Selector](https://planepals.app/map-selec)
 2. Click on the map to select your desired location
 3. Adjust the Box Size at the top right
 4. Click **Export** to copy the `latitude,longitude,size_km` string to your clipboard
