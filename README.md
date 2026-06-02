@@ -115,19 +115,19 @@ For security, you should restrict your API key:
 Windows:
 
 ```
-ppmap.exe --xplane-path <PATH> --bbox <LAT,LON,SIZE> --google-api-key <KEY> --lod <LOD>
+./ppmap.exe --xplane-path "<PATH>" --bbox "<LAT,LON,SIZE>" --google-api-key "<KEY>" --lod "<LOD>"
 ```
 
 MacOS:
 
 ```
-./ppmap.bin --xplane-path <PATH> --bbox <LAT,LON,SIZE> --google-api-key <KEY> --lod <LOD>
+./ppmap.bin --xplane-path "<PATH>" --bbox "<LAT,LON,SIZE>" --google-api-key "<KEY>" --lod "<LOD>"
 ```
 
 Linux:
 
 ```
-./ppmap --xplane-path <PATH> --bbox <LAT,LON,SIZE> --google-api-key <KEY> --lod <LOD>
+./ppmap --xplane-path "<PATH>" --bbox "<LAT,LON,SIZE>" --google-api-key "<KEY>" --lod "<LOD>"
 ```
 
 #### Required Arguments
