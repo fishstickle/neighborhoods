@@ -1,5 +1,9 @@
 # X-Plane Neighborhood Generator
 
+## NEW UI Available (Windows and Macos)
+
+Download `Neighborhoods.exe` or `Neighborhoods.app` from the [Releases page](https://github.com/fishstickle/neighborhoods/releases)
+
 ## ⚠️ Important Disclaimers
 
 ### Offline Storage of 3D Tiles
@@ -150,6 +154,8 @@ export REQUESTS_CA_BUNDLE=/etc/ssl/cert.pem
 | Argument | Description | Default |
 |----------|-------------|---------|
 | `--lod` | Level of detail: `low`, `medium`, `high`, or `ultra` | `low` (20m geo error) |
+| `--elevation` | Add an elevation offset in meters (e.g., `--elevation 10`) | `0` |
+| `--adj-elevation` | Adjust the elevation offset of existing tiles in the --bbox (doesn't download new tiles) | `0` |
 
 #### LOD (Level of Detail) Explained
 
